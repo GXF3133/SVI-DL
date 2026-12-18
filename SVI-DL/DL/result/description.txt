@@ -1,1 +1,0 @@
-The picking results of the test dataset are stored in this place.
